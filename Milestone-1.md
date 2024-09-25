@@ -55,7 +55,10 @@ Set it up with the VM Network and did the minimal installation utilizing Xubuntu
 Erased disk to create installation and set password and username.
 
 Deliverable 3:
+![{D282B86A-BC62-4BC4-BD5B-F3D7CEB9E197}](https://github.com/user-attachments/assets/504195d0-fb60-43b0-b9b7-9858f1c5e666)
 
+Deliverable 4:
+![{73501D75-3E85-4627-AAA9-157FADC96C44}](https://github.com/user-attachments/assets/fcf73e09-e5d6-4acf-8244-a88056fbbc89)
 
 
 
