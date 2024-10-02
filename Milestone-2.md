@@ -11,7 +11,7 @@ I set it to pull from my Datastore ISO folder for the ISO, and made sure that it
 Make sure to install Windows Server 2019 Standard Evaluation W/ the Desktop Experience so you can have a GUI!
 ![{31BFC2E8-4D5F-4766-BF40-C6C5F22DEEC2}](https://github.com/user-attachments/assets/b047232f-5981-4187-82c9-4e88216dd8e3)
 
-SET A BASE SNAPSHOT OF YOUR VM (Important in case you want to have a base config to go back to that doesn't have an admin password set).
+
 
 I then navigated to the search icon and typed in sconfig, which brought me to the configuration prompt. I then started to install all updates from there.
 ![{691D3C79-2D22-4314-87FE-5F02B43BB9FE}](https://github.com/user-attachments/assets/acec3f1d-63fb-4705-a095-387ad51db242)
@@ -19,4 +19,9 @@ I then navigated to the search icon and typed in sconfig, which brought me to th
 ![{ABD23464-6CA6-4C05-A0CF-A4D265138CA0}](https://github.com/user-attachments/assets/39b796ab-dbc5-4965-bb9d-86c2c98eb28e)
 
 
+I was able to set my updates to Manual after performing all possible updates. To enable this, use option 6 and choose M for manual.
+![{802948AD-7994-4A34-894E-13062BD09B69}](https://github.com/user-attachments/assets/249a7221-6c04-4676-bb6e-3c3f9997d1e0)
 
+
+
+SET A BASE SNAPSHOT OF YOUR VM (Important in case you want to have a base config to go back to that doesn't have an admin password set).
