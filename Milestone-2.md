@@ -22,6 +22,12 @@ I then navigated to the search icon and typed in sconfig, which brought me to th
 I was able to set my updates to Manual after performing all possible updates. To enable this, use option 6 and choose M for manual.
 ![{802948AD-7994-4A34-894E-13062BD09B69}](https://github.com/user-attachments/assets/249a7221-6c04-4676-bb6e-3c3f9997d1e0)
 
+Completing this, I worked on installing SSH and Sysprep the System.
+
+I used the following commands in order to do so, after installing SSH I was able to successfully SSH to my Windows Server via my mgmt1 system.
+https://raw.githubusercontent.com/gmcyber/480share/master/ssh-prep.ps1
+![{02C4EE33-835C-4F91-B340-6DFA20ACC345}](https://github.com/user-attachments/assets/31b433e3-18a8-4d69-8cd8-141a34e9ac0e)
+
 
 
 SET A BASE SNAPSHOT OF YOUR VM (Important in case you want to have a base config to go back to that doesn't have an admin password set).
