@@ -28,6 +28,32 @@ I used the following commands in order to do so, after installing SSH I was able
 https://raw.githubusercontent.com/gmcyber/480share/master/ssh-prep.ps1
 ![{02C4EE33-835C-4F91-B340-6DFA20ACC345}](https://github.com/user-attachments/assets/31b433e3-18a8-4d69-8cd8-141a34e9ac0e)
 
-
+After completing the commands, the system restarted. Complete the last two and set the network config.
 
 SET A BASE SNAPSHOT OF YOUR VM (Important in case you want to have a base config to go back to that doesn't have an admin password set).
+
+After this was all set, I started to set up the rest of my system.
+I set the hostname as dc1-riley
+I set my domain name as riley.local after installing ADDS and DNS on my panel with management tools
+After creating my forest and promoting to Domain Controller, I was ready to add my user.
+I added user rileybashaw-adm and added it to Domain Admins and Enterprise Admins.
+
+I then started to add A Records and PTR Records via DBS Manager. Here you can see I have both the 17.0.10 and 3.168.192 reverse lookup zones.
+![{2751B859-2DEB-4FDD-91E5-C15CE73AE029}](https://github.com/user-attachments/assets/931a18f0-0003-459c-9ac6-53e72d124e18)
+
+Here you can see I also have the A records for all of my hosts.
+
+![{3B553723-76C7-4080-AFE8-0786A607708E}](https://github.com/user-attachments/assets/28295198-3ad7-4673-aac0-19d417611d63)
+
+In addition I made sure to add records for both my Super and the vCenter as you can see in the screenshots.
+
+
+Once this was complete, I was able to SSH into the dc1-riley utilizing my mgmt01-riley machine to provide the following information in the screenshot.
+ 
+DELIVERABLE 1
+![{CAB361B4-23F4-47D2-BE16-E3C439AD415F}](https://github.com/user-attachments/assets/97279f9a-35d4-4f86-b5e0-2a9dc95dca66)
+
+
+
+
+
