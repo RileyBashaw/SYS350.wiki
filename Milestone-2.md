@@ -54,6 +54,11 @@ DELIVERABLE 1
 ![{CAB361B4-23F4-47D2-BE16-E3C439AD415F}](https://github.com/user-attachments/assets/97279f9a-35d4-4f86-b5e0-2a9dc95dca66)
 
 
+After this is complete, make sure your mgmt1 vm is on 10.0.17.4 and on the local domain (riley.local).
+
+Then, make sure the vcenter ISO file to your datastore (in my case, datastore 2) attach this ISO to mgmt1's 
+
+
 
 
 
