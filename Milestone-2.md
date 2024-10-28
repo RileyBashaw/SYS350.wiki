@@ -59,9 +59,28 @@ After this is complete, make sure your mgmt1 vm is on 10.0.17.4 and on the local
 Then, make sure the vcenter ISO file to your datastore (in my case, datastore 2) attach this ISO to mgmt1's.\
 
 
-Following this, make sure NSlookup works for finding your  
+Following this, make sure NSlookup works!  
 
 
+![{14B0B0D4-4EB0-4634-B0EF-C5FBEC1D7B85}](https://github.com/user-attachments/assets/898710ac-df88-426e-a3cf-0a812c53ce9c)
+
+Go into your VM "manage" section and change NTP server under Time & Date.
+Should look like this after being altered:
+![{DDB7525F-5CC7-4CE1-83D4-6AF4E8F76B3A}](https://github.com/user-attachments/assets/a050c2e8-a3cb-4920-b573-d6edaec5c0d6)
+
+Set it to run under Services.
+
+Make sure your VMWare iso is mounted within mgmt1, you will know once you can access this:
+![{35EFC52C-8A1A-41B9-B7C4-92D47C13D030}](https://github.com/user-attachments/assets/6a4a85a9-21af-44e8-831a-67ffb0fedb1e)
+
+Find the installer for linux 64 bit, and click on the installer.
+![{2F420653-D9AE-4A24-879C-EDD24354700C}](https://github.com/user-attachments/assets/f7ab25b8-275e-479b-affc-723231439af1)
+
+![{46CEA84C-3F35-45B1-998B-9CFBCDC2596A}](https://github.com/user-attachments/assets/a5585fd8-ee60-483b-90d0-21f016aa1ac2)
+
+![{9706CEF2-DB51-4AE7-9D49-9CEC83B45B0A}](https://github.com/user-attachments/assets/f70f7cc3-1181-4cc7-9421-223d1d6bb50d)
+![{53D1FB1B-3828-4E8E-BE72-E19F8D1B4F22}](https://github.com/user-attachments/assets/be46d81e-7448-4b9a-bb95-f5ed50ffb102)
+![{5A8D6CEC-59FA-47D4-A616-DC42D873637C}](https://github.com/user-attachments/assets/832c01ff-734b-4937-a16b-e38af9479e20)
 
 
 
