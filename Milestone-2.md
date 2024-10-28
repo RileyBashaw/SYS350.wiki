@@ -83,6 +83,9 @@ Find the installer for linux 64 bit, and click on the installer.
 ![{5A8D6CEC-59FA-47D4-A616-DC42D873637C}](https://github.com/user-attachments/assets/832c01ff-734b-4937-a16b-e38af9479e20)
 
 ![{655B169F-AE21-4596-A61B-C56B12146C1E}](https://github.com/user-attachments/assets/838b96a7-c3ce-4664-a51b-181e12c3af7b)
-![{B895BF75-FA10-46A8-87D2-A8A5945E955B}](https://github.com/user-attachments/assets/23c11a46-9472-42e3-a6ae-8406b0031315)
+
+
+![{EA477DE7-A1AE-4D90-A09F-1F7BAAE625DD}](https://github.com/user-attachments/assets/f1b741bc-d3b4-49ce-af68-603482b756ab)
+![{24CBD137-F9E2-45EC-8116-4309845AFF14}](https://github.com/user-attachments/assets/f63a963f-8ab8-48fb-ac96-ee0db54384a9)
 
 
