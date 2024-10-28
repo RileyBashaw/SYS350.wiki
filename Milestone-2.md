@@ -56,7 +56,10 @@ DELIVERABLE 1
 
 After this is complete, make sure your mgmt1 vm is on 10.0.17.4 and on the local domain (riley.local).
 
-Then, make sure the vcenter ISO file to your datastore (in my case, datastore 2) attach this ISO to mgmt1's 
+Then, make sure the vcenter ISO file to your datastore (in my case, datastore 2) attach this ISO to mgmt1's.\
+
+
+Following this, make sure NSlookup works for finding your  
 
 
 
