@@ -88,4 +88,21 @@ Find the installer for linux 64 bit, and click on the installer.
 ![{EA477DE7-A1AE-4D90-A09F-1F7BAAE625DD}](https://github.com/user-attachments/assets/f1b741bc-d3b4-49ce-af68-603482b756ab)
 ![{24CBD137-F9E2-45EC-8116-4309845AFF14}](https://github.com/user-attachments/assets/f63a963f-8ab8-48fb-ac96-ee0db54384a9)
 
+After the setup is complete for the previous screen, you will be brought to the second part of the setup:
 
+utilize vcenter.local as your domain, and administrator as the given user. Set your password in order to continue and finish the setup.
+
+![{C08BC5B2-D468-409F-BAE5-0E34D969DE39}](https://github.com/user-attachments/assets/7652437d-1b0c-4f54-82d4-a67757667131)
+
+![{CDB29DB1-3B18-4AA5-9EF1-BA2F62591C47}](https://github.com/user-attachments/assets/27eff6b3-2f84-425b-ae5a-c14ae4043617)
+
+Login to your vCenter using admin credentials!
+![{3CF799AC-6D39-4E1E-8F26-2646C64022B0}](https://github.com/user-attachments/assets/42648d43-eff4-469e-b443-db35f1e2fbf1)
+
+
+Stage and Install updates once logged in!
+![{939521B6-74CA-465B-AC73-AB787C15CDA2}](https://github.com/user-attachments/assets/c4d15a9c-d2a0-41f7-8bc5-130c0826dded)
+
+
+
+Reflection: This lab was overall not too difficult, aside from the issues I encountered regarding the vCenter installation. The license had expired for my ESXi, therefor I was unable to power on and off VMs and create new ones, which is why my installation kept stalling (stuck at 0% initialization for hours). Overall, I feel like I learned a lot from this lab, and it is especially a reminder to make sure I complete milestones on time so I don't run into these issues.
