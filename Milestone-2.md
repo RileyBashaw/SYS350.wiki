@@ -103,6 +103,22 @@ Login to your vCenter using admin credentials!
 Stage and Install updates once logged in!
 ![{939521B6-74CA-465B-AC73-AB787C15CDA2}](https://github.com/user-attachments/assets/c4d15a9c-d2a0-41f7-8bc5-130c0826dded)
 
+After updates are complete (Will take a while and prevent login) It will show Installation has succeeded!
+![{E0FC87B9-9642-44B6-9D64-6ECE079735AA}](https://github.com/user-attachments/assets/7147a9a3-3933-4485-9644-c5d4c49f020d)
+
+Deliverable 2:
+![{01786C64-6FC6-48E9-AB51-86D3946D6A1D}](https://github.com/user-attachments/assets/a59d277c-e1fb-4d32-9f84-b9d426df5230)
+
+![{1BC8C7C2-4C21-45A5-B6CC-E59748460BF0}](https://github.com/user-attachments/assets/cff4e806-b259-49de-a1f9-28ea8fc8af16)
+
+License applied! 
+
+After applying the license, add SYS350 as a host to the vSphere Client.
+
+![{0B3DEFC3-6085-44C0-899E-17AB5F63788B}](https://github.com/user-attachments/assets/efd75171-cdec-4458-a0f9-1ee719a72ef0)
 
 
-Reflection: This lab was overall not too difficult, aside from the issues I encountered regarding the vCenter installation. The license had expired for my ESXi, therefor I was unable to power on and off VMs and create new ones, which is why my installation kept stalling (stuck at 0% initialization for hours). Overall, I feel like I learned a lot from this lab, and it is especially a reminder to make sure I complete milestones on time so I don't run into these issues.
+
+Reflection: This lab was overall not too difficult just took a good amount of time, aside from the issues I encountered regarding the vCenter installation. The license had expired for my ESXi, therefor I was unable to power on and off VMs and create new ones, which is why my installation kept stalling (stuck at 0% initialization for hours). Overall, I feel like I learned a lot from this lab, and it is especially a reminder to make sure I complete milestones on time so I don't run into these issues.
+
+
