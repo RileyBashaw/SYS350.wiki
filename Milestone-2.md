@@ -117,6 +117,21 @@ After applying the license, add SYS350 as a host to the vSphere Client.
 
 ![{0B3DEFC3-6085-44C0-899E-17AB5F63788B}](https://github.com/user-attachments/assets/efd75171-cdec-4458-a0f9-1ee719a72ef0)
 
+In order to join my domain, I ran into the issue where my username did NOT include a . in between rileybashaw in my username. Here you can see once the information for your Active Directory is entered, you will have success in joining.
+![{73151250-A376-426F-8BC6-F1A8D9450CCE}](https://github.com/user-attachments/assets/5953e27d-3597-413b-8f49-b22e11819fb6)
+
+Add the identity source:
+![{2BE1988F-1D81-4285-9D34-6F1E6BBB668C}](https://github.com/user-attachments/assets/14a5c0b4-ceaf-4898-b9f2-10e2aa690d65)
+
+Next, go to users and groups and add Domain Admin after modifying the Administrator group.
+
+![{154D4D6B-A4D8-4CF1-BA76-86D4EA8E6AA1}](https://github.com/user-attachments/assets/4e3056c6-a784-44f7-83af-3749fa8e1f34)
+
+Now, logout of the session once it's saved, and login as a domain user (I used rileybashaw-adm).
+
+Once successful you will see yourself logged in as a domain user!
+![{FDF26469-E733-40BA-A5E2-67B73BD8966D}](https://github.com/user-attachments/assets/e3c46872-e7da-4291-8bc4-807cd6299c05)
+
 
 
 Reflection: This lab was overall not too difficult just took a good amount of time, aside from the issues I encountered regarding the vCenter installation. The license had expired for my ESXi, therefor I was unable to power on and off VMs and create new ones, which is why my installation kept stalling (stuck at 0% initialization for hours). Overall, I feel like I learned a lot from this lab, and it is especially a reminder to make sure I complete milestones on time so I don't run into these issues.
