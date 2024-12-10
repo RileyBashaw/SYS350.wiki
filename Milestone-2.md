@@ -131,7 +131,7 @@ Now, logout of the session once it's saved, and login as a domain user (I used r
 
 Once successful you will see yourself logged in as a domain user!
 ![{FDF26469-E733-40BA-A5E2-67B73BD8966D}](https://github.com/user-attachments/assets/e3c46872-e7da-4291-8bc4-807cd6299c05)
-
+Deliverable 3
 
 
 Reflection: This lab was overall not too difficult just took a good amount of time, aside from the issues I encountered regarding the vCenter installation. The license had expired for my ESXi, therefor I was unable to power on and off VMs and create new ones, which is why my installation kept stalling (stuck at 0% initialization for hours). Overall, I feel like I learned a lot from this lab, and it is especially a reminder to make sure I complete milestones on time so I don't run into these issues.
