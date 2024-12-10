@@ -51,8 +51,17 @@ Select 350 Internal Network.
 
 Follow the customization template as shown:
 ![{2FDE7CD2-8BB9-4F27-9D93-F4360B782BF1}](https://github.com/user-attachments/assets/d69ed7b4-fe27-4a2c-b517-5d5e12c07b24)
-![{F9F9342F-F5FB-4EB4-B3BB-0FFB2D1C4589}](https://github.com/user-attachments/assets/1626ff57-73d1-4558-87f1-7856b0c247bc)
+![{0B59DD51-D44A-4284-AD6D-E22E03FA0104}](https://github.com/user-attachments/assets/529b26c9-f8ee-4051-916f-845a1e3bed0b)
+
 ![{3E36FAC7-10C0-4AC3-B198-4DF171ECB52F}](https://github.com/user-attachments/assets/3df520be-fa22-4abc-b897-45c5dc9b6e47)
 ![{D9340C63-4D41-4926-901D-D786F94C29A4}](https://github.com/user-attachments/assets/89e9a3b4-7145-4c07-80d2-9cf5e2b93474)
 
 At this point, you will be ready to complete!
+![{266B3582-8932-494F-BC11-FAF58177112F}](https://github.com/user-attachments/assets/1a880474-a551-49e4-a62b-52370a254d87)
+
+Click finish!
+
+Repeat these same steps for nested 2&3!
+
+![{B26DD1A2-D3AD-477C-A3AA-A6772DDCD8BB}](https://github.com/user-attachments/assets/f7d3e131-40a1-4497-add0-e75bbc75389d)
+
