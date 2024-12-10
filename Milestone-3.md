@@ -1,0 +1,58 @@
+### Part 1:
+
+Step 1:
+
+Start by creating pointer records with the following addresses on ad350
+
+nested1: 10.0.17.20
+nested2: 10.0.17.30
+nested3: 10.0.17.40
+
+![{6CFE03DA-A87C-41BF-9901-846A70C3B0F8}](https://github.com/user-attachments/assets/fbd05a37-5ab9-4226-96ca-1caed5557d17)
+
+![{B48404A2-9D8A-4A0F-A078-2DA679919962}](https://github.com/user-attachments/assets/0c1daa70-14ca-417e-963c-e976fd3c6251)
+
+As you can see, they can be seen added to both the Forward Lookup and Reverse Lookup Zones.
+
+Deliverable 1: Here you can see the following A records for nests 1-3.
+![{0AC4DAD0-9CA6-4A53-B184-EF658C1AE021}](https://github.com/user-attachments/assets/5a4eca20-1eed-4811-a0e2-46952f3a5b99)
+
+
+Step 2: ESXI Auto-Start
+
+Enable autostart by going to Host>Manage>System>Autostart
+![{EA09A32C-5350-4F69-BAFE-D0B0B186FB7D}](https://github.com/user-attachments/assets/42425e70-1e9f-451c-82a2-0bfc425075ef)
+
+Change the order to the same as shown:
+![{AC5B9941-7E72-4DAC-8197-F3270551BBEA}](https://github.com/user-attachments/assets/8cc5a6f6-5541-486c-b714-93abdd8900f0)
+
+Step 3: ESXi Virtual Appliances
+
+Now it's time to get the ESXi appliance installed using the OVA template File - Get it via the class server web page.
+
+(However I got it locally from a friend (Ainsley) Due to the server not functioning correctly.
+
+I uploaded the file locally and was able to get it to utilize the template.
+
+Rename the VM to nested1.
+
+The template given is fine and accepts my OVF template.
+
+![{FFD8E512-79B0-4F5B-8F86-70D6DA507AAA}](https://github.com/user-attachments/assets/e16110c6-2e28-4484-8047-dee03cd1fc7f)
+
+Agree to all the conditions/license agreements!
+
+Select the "Thin Provision" and Datastore 1.
+
+![{2BEB15DD-63C8-4347-A7D4-1B2C731A26D4}](https://github.com/user-attachments/assets/834cab28-0ddc-432f-989c-6a37709387b0)
+
+Select 350 Internal Network.
+![{86484D32-B63E-44AC-83C7-6CCCFF517560}](https://github.com/user-attachments/assets/18cdc3a0-60d7-4727-b160-bfafcced45c4)
+
+Follow the customization template as shown:
+![{2FDE7CD2-8BB9-4F27-9D93-F4360B782BF1}](https://github.com/user-attachments/assets/d69ed7b4-fe27-4a2c-b517-5d5e12c07b24)
+![{F9F9342F-F5FB-4EB4-B3BB-0FFB2D1C4589}](https://github.com/user-attachments/assets/1626ff57-73d1-4558-87f1-7856b0c247bc)
+![{3E36FAC7-10C0-4AC3-B198-4DF171ECB52F}](https://github.com/user-attachments/assets/3df520be-fa22-4abc-b897-45c5dc9b6e47)
+![{D9340C63-4D41-4926-901D-D786F94C29A4}](https://github.com/user-attachments/assets/89e9a3b4-7145-4c07-80d2-9cf5e2b93474)
+
+At this point, you will be ready to complete!
