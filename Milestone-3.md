@@ -136,3 +136,23 @@ Add the DNS to the wired connection, make sure DHCP is automatic too:
 install VMware Tools by the prompt:
 ![image](https://github.com/user-attachments/assets/b8adae01-aa31-47f6-94d8-786d4fb84048)
 
+Follow the install prompt
+![image](https://github.com/user-attachments/assets/70232f53-315a-4423-89a8-9ddcff1fdecf)
+
+Here you can see it's fully installed.
+![image](https://github.com/user-attachments/assets/2f642c4a-e81f-429b-8a92-67bc16df7be9)
+
+Make sure to power off the VM and remove the CD and point it to the host device.
+
+Make sure Perl is installed too!
+![image](https://github.com/user-attachments/assets/0cd6400b-0e11-4bd5-a98d-a38084a7c1ca)
+
+HAD TO CHANGE SCOPE TO 101-250 IN ORDER TO FIX CONNECTIVITY ISSUE!!!
+
+## Step 3:
+
+Now convert the VM to a template (Make sure it's turned off)
+![image](https://github.com/user-attachments/assets/fff106ef-17d1-480b-95bd-fd458b984e8f)
+
+
+One of my major issues with this lab was figuring out why I was unable to connect to my network on the TemplateXubuntu machine. It turns out that the IP was being shared by my Mgmt VM which in turn was within the scope I set. I changed the scope to 101-250 on my DHCP given Mgmt VM was using 10.0.17.100. This was an easy fix once I figured it out, since the Mgmt VM was static and I just had to change the scope for my DHCP.
