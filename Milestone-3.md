@@ -65,3 +65,74 @@ Repeat these same steps for nested 2&3!
 
 ![{B26DD1A2-D3AD-477C-A3AA-A6772DDCD8BB}](https://github.com/user-attachments/assets/f7d3e131-40a1-4497-add0-e75bbc75389d)
 
+Default password for all was set differently from my standard chosen password so it took me a while to figure out.
+
+Add these nested VM's ips to create new hosts in host view!
+
+Deliverable 2:
+Screenshot of my hosts
+![image](https://github.com/user-attachments/assets/e9ad4b3f-bb7d-4274-9f1f-f814f7e22654)
+
+### Part 2: TEMPLATES
+
+Step 1: Configure DHCP
+
+![image](https://github.com/user-attachments/assets/e915ee19-9d83-400d-9a0d-a5175bc24e20)
+Installed
+![image](https://github.com/user-attachments/assets/aa086322-124b-4c30-b45c-4332afd8bc54)
+
+Add a new scope:
+![image](https://github.com/user-attachments/assets/479d4b18-83b7-4e68-bdb9-605672eedbb2)
+
+![image](https://github.com/user-attachments/assets/26885ae0-58d9-402c-8c05-15cae529bdc9)
+
+Edit the start and end IP and subnet mask:
+![image](https://github.com/user-attachments/assets/2ba7a086-b3f0-45c2-8801-c06e75eaa78f)
+
+![image](https://github.com/user-attachments/assets/e46ed018-f121-4300-9252-c9bec9a746fd)
+
+![image](https://github.com/user-attachments/assets/c5bafd10-e063-44ee-bd24-77b4d94c8c74)
+
+Step 2: Create new Ubuntu VM
+
+Allow 443 traffic via firewall on ESXi
+
+Hosts>Super1>Firewall>Configure
+(Make sure to do this via vSphere Client)
+Outgoing and check all
+![image](https://github.com/user-attachments/assets/7cfafc4c-bb19-4e35-8cea-a4a4e9e35a91)
+
+Turn on SSH on ESXi host
+
+![image](https://github.com/user-attachments/assets/4e15d993-5813-4a2d-9339-64024139b226)
+
+Now SSH into super1 via mgmt1
+
+![image](https://github.com/user-attachments/assets/b06c26ce-bc9f-43aa-b076-6b8bfcfb1cc0)
+
+## (I actually decided to go an alternative route given I was having trouble using wget for my image, so I decided to use the standard Xubuntu).
+
+
+After setting up the base VM on vSphere (select xubuntu in datastore for CDROM, thin provision, 3gb or more of ram, and 350 Internal for network.) My instance on vSphere crashed so I moved over to ESXi Host Client and was able to continue from there.
+
+![image](https://github.com/user-attachments/assets/b7534132-a189-4afa-905b-d6be5f61587d)
+
+THe VM should get a DHCP IP automatically as well given that is set up.
+
+Install VM tools as well.
+
+Set up your OS:
+
+I used the following - 
+name: Riley
+Computers name: Template
+username: template
+Standard password, and login automatically
+
+Add the DNS to the wired connection, make sure DHCP is automatic too:
+![image](https://github.com/user-attachments/assets/e87940f0-a1d5-439a-9585-65002eb759d6)
+
+
+install VMware Tools by the prompt:
+![image](https://github.com/user-attachments/assets/b8adae01-aa31-47f6-94d8-786d4fb84048)
+
