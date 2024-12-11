@@ -154,5 +154,28 @@ HAD TO CHANGE SCOPE TO 101-250 IN ORDER TO FIX CONNECTIVITY ISSUE!!!
 Now convert the VM to a template (Make sure it's turned off)
 ![image](https://github.com/user-attachments/assets/fff106ef-17d1-480b-95bd-fd458b984e8f)
 
+![image](https://github.com/user-attachments/assets/7c958e32-2e03-4e50-a6e5-d919d26194a6)
+
+Go to VM Customization Specifications - 
+Menu> Policies and Profiles> VM Customization Specifications
+
+Fill in your information:
+![image](https://github.com/user-attachments/assets/5cc3930d-fe36-4ebb-b8c3-00e02df6356f)
+
+![image](https://github.com/user-attachments/assets/d430a42c-bfb8-450c-95fd-2bedc627caf1)
+
+## Step 4:
+Create new VM from template.
+
+![image](https://github.com/user-attachments/assets/5d1cb899-5ac8-409f-a194-c1bf9efdd210)
+
+I named it Ubuntu-01-riley.
+
+I also chose "Customize the operating system"
+
+![image](https://github.com/user-attachments/assets/9cb8ad70-bfdb-4ff3-b755-7c398bad95a2)
+
+
+
 
 One of my major issues with this lab was figuring out why I was unable to connect to my network on the TemplateXubuntu machine. It turns out that the IP was being shared by my Mgmt VM which in turn was within the scope I set. I changed the scope to 101-250 on my DHCP given Mgmt VM was using 10.0.17.100. This was an easy fix once I figured it out, since the Mgmt VM was static and I just had to change the scope for my DHCP.
