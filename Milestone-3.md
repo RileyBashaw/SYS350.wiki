@@ -194,5 +194,15 @@ Uploading it via my personal machine to the datastore2:
 ![image](https://github.com/user-attachments/assets/95dc9f95-d9bb-41e7-a9da-0b6ab868b16c)
 VM creation finalized.
 
+Had to use open vmware tools for Rocky 8:
+https://docs.vmware.com/en/VMware-Tools/12.4.0/com.vmware.vsphere.vmwaretools.doc/GUID-C48E1F14-240D-4DD1-8D4C-25B6EBE4BB0F.html
 
-One of my major issues with this lab was figuring out why I was unable to connect to my network on the TemplateXubuntu machine. It turns out that the IP was being shared by my Mgmt VM which in turn was within the scope I set. I changed the scope to 101-250 on my DHCP given Mgmt VM was using 10.0.17.100. This was an easy fix once I figured it out, since the Mgmt VM was static and I just had to change the scope for my DHCP.
+Installed Perl once again!
+
+![image](https://github.com/user-attachments/assets/1f384bae-b514-4830-b490-7106c5478461)
+
+All set and installed with openvm tools running!
+![image](https://github.com/user-attachments/assets/d9fcfb0d-0281-4976-9464-40c6ef33ef7c)
+
+
+One of my major issues with this lab was figuring out why I was unable to connect to my network on the TemplateXubuntu machine. It turns out that the IP was being shared by my Mgmt VM which in turn was within the scope I set. I changed the scope to 101-250 on my DHCP given Mgmt VM was using 10.0.17.100. This was an easy fix once I figured it out, since the Mgmt VM was static and I just had to change the scope for my DHCP. Aside from this everything went quite smoothly, just standard 
