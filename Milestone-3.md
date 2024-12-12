@@ -14,7 +14,7 @@ nested3: 10.0.17.40
 
 As you can see, they can be seen added to both the Forward Lookup and Reverse Lookup Zones.
 
-Deliverable 1: Here you can see the following A records for nests 1-3.
+# Deliverable 1: Here you can see the following A records for nests 1-3.
 ![{0AC4DAD0-9CA6-4A53-B184-EF658C1AE021}](https://github.com/user-attachments/assets/5a4eca20-1eed-4811-a0e2-46952f3a5b99)
 
 
@@ -69,7 +69,7 @@ Default password for all was set differently from my standard chosen password so
 
 Add these nested VM's ips to create new hosts in host view!
 
-Deliverable 2:
+# Deliverable 2:
 Screenshot of my hosts
 ![image](https://github.com/user-attachments/assets/e9ad4b3f-bb7d-4274-9f1f-f814f7e22654)
 
@@ -175,7 +175,24 @@ I also chose "Customize the operating system"
 
 ![image](https://github.com/user-attachments/assets/9cb8ad70-bfdb-4ff3-b755-7c398bad95a2)
 
+Customize guest OS:
+![image](https://github.com/user-attachments/assets/bc0c9769-f1ae-4189-b71f-17562b0a3934)
 
+Finish:
+![image](https://github.com/user-attachments/assets/b578068e-5d10-419f-8d47-57747c36f7df)
+
+Here you can see the finished task of the clone:
+# DELIVERABLE 3
+![image](https://github.com/user-attachments/assets/1b41dc20-7570-41ac-b822-a12b5e295484)
+
+## Step 5:
+
+Download Rocky8 VM ISO and repeat steps to create this as an additional VM.
+
+Uploading it via my personal machine to the datastore2:
+
+![image](https://github.com/user-attachments/assets/95dc9f95-d9bb-41e7-a9da-0b6ab868b16c)
+VM creation finalized.
 
 
 One of my major issues with this lab was figuring out why I was unable to connect to my network on the TemplateXubuntu machine. It turns out that the IP was being shared by my Mgmt VM which in turn was within the scope I set. I changed the scope to 101-250 on my DHCP given Mgmt VM was using 10.0.17.100. This was an easy fix once I figured it out, since the Mgmt VM was static and I just had to change the scope for my DHCP.
