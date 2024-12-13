@@ -21,3 +21,6 @@ I then followed the guide at the link shown to complete my github integration:
 https://medium.com/@ak4634/a-step-by-step-guide-to-setting-up-your-github-account-on-ubuntu-69143502b7d0
 
 
+https://github.com/user-attachments/assets/105ec3c9-570c-4f91-a6ed-4c90264a7223
+
+
