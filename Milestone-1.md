@@ -61,4 +61,8 @@ Deliverable 4:
 ![{73501D75-3E85-4627-AAA9-157FADC96C44}](https://github.com/user-attachments/assets/fcf73e09-e5d6-4acf-8244-a88056fbbc89)
 
 
+Reflection:
+
+This lab was quite easy by comparison to what I expected. I was able to complete installation quite easily and really only encountered any issues once I was trying to initially install, because the previous user had left their blade unwiped, so I just had to wipe the machine and install ESXi once again. I was quite confused at the start of the lab given I wasn't sure why the root password wouldn't work, and it was due to the fact that the previous owner had set their own while I didn't realize it was unwiped. After this issue was fixed I was set to get things installed, and it didn't take too long to figure things out. 
+
 
