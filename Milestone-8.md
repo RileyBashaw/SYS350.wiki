@@ -1,4 +1,4 @@
-This lab was done with Riley Bashaw
+This lab was done with Ainsley Smith!
 
 ## Task 1
 
