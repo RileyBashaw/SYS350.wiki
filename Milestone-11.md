@@ -122,6 +122,6 @@ Part of it (connectivity not fully there due to dns config)
 
 
 Reflection:
-Initially had difficulty with the virtual switch setup via HyperV, however fortunately we were able to figure it out and still maintain internet access. Everything went quite well in terms of general installation and setup, no complaints!!
+Initially had difficulty with the virtual switch setup via HyperV, however fortunately we were able to figure it out and still maintain internet access. Everything went quite well in terms of general installation and setup, however the Windows 11 VM had some issues with connectivity due to DNS, however given time constraints we were limited on what we could do. Aside from this one hiccup, all good!
 
 
