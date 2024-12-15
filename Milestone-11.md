@@ -116,7 +116,9 @@ Once set up, boot up the Windows 11 VM and start to install!
 
 Use Shift+F10 and enter the command OOBE\BYPASSNRO to skip microsoft account creation+internet setup.
 
-
+Deliverable 3:
+![{4E20294D-AE14-4751-A1A4-8478C0B3412C}](https://github.com/user-attachments/assets/70cd942a-4e46-4e47-b696-407708bed1b2)
+Part of it (connectivity not fully there due to dns config)
 
 
 Reflection:
