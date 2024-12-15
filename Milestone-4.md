@@ -24,6 +24,23 @@ https://medium.com/@ak4634/a-step-by-step-guide-to-setting-up-your-github-accoun
 ## DELIVERABLE 1
 https://github.com/user-attachments/assets/105ec3c9-570c-4f91-a6ed-4c90264a7223
 
+Deliverable 2 Description:
+Since it is not fully function I will give a description of what it does. (Plus I'm limited on time)
+
+The import commands import the given functions into the script.
+
+On line 13 I was attempted to load info from the vcenter-conf.json file (which existed) but for some reason it kept having difficulties.
+
+The following commands on lines 16-18 log me into Vcenter as admin and print that on the screen that I'm logging in.
+
+It then prompts for password on line 20 and the following will try to connect me to it as well as print if it is successful.
+
+I can then select various options to get info about vcenter, so I can get session details, VM details, vCenter info and exit if I please.
+
+If any passwords are incorrectly entered it will say there's an error, or give invalid option if I select a number that doesn't exist from my list.
+
+
+
 
 Reflection:
 Was able to successfully get the first parts of the deliverable set up for VS Code and github connection. As you can see, I have my file within my code folder labeled README.md that was my test commit. This was the first deliverable completed for the assignment. You can see this in the attached video deliverable.
