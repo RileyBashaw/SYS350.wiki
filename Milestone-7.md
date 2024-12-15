@@ -14,3 +14,14 @@ Create users for the groups sysadmin and webdev all within your AD Users and Com
 ![{6D8074A5-8891-4E8F-B4E0-7067A2AF0709}](https://github.com/user-attachments/assets/e8120f6a-4d87-4f70-8657-f52f06a83a35)
 
 ![{EE34BF72-527F-4002-8858-0F7834021628}](https://github.com/user-attachments/assets/b9f03422-f42d-482a-b6ee-05ccf786aea0)
+
+![{A9EDEE6C-BC0A-44CF-B301-31A20CC73039}](https://github.com/user-attachments/assets/eb176e25-fafa-43d2-a4c8-54561f37272e)
+
+![{BF7A7315-5A68-42E3-B9AD-38F6AC9E44CE}](https://github.com/user-attachments/assets/7d03bda8-e13f-4288-b27a-05afa11f2bbf)
+
+
+Reflection: Tried various times to get the network properly accessible, was able to ping both 10.0.6.2 AND 10.0.5.2 *(DMZ and MGMT) from my other machines but were inaccessible from the cloned VMS. permissions were set properly as you can see and AD accounts and groups. Networks were set up properly per my documentation but something kept going wrong.
+
+
+
+DONE IN COLLABORATION WITH AINSLEY SMITH
