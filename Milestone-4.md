@@ -25,6 +25,8 @@ https://medium.com/@ak4634/a-step-by-step-guide-to-setting-up-your-github-accoun
 https://github.com/user-attachments/assets/105ec3c9-570c-4f91-a6ed-4c90264a7223
 
 
-Was able to successfully get the first parts of the deliverable set up for VS Code and github connection. As you can see, I have my file within my code folder
+Reflection:
+Was able to successfully get the first parts of the deliverable set up for VS Code and github connection. As you can see, I have my file within my code folder labeled README.md that was my test commit. This was the first deliverable completed for the assignment. You can see this in the attached video deliverable.
+
 Had difficulty getting the code for the first running properly. Was given permission to use base code from Jacob Williams and modified it to make it my own. Used help from ChatGPT to try to get as much variation as I could to make it my own. Ran into issues with vCenter properly working so I was unable to get it fully functional, but from what I know about the code, it would work if I could get around the json file issue on line 13. 
 
