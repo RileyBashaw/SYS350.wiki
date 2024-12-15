@@ -112,9 +112,14 @@ Once set up, boot up the Windows 11 VM and start to install!
 
 ![{24E170AF-1D09-4FBC-9676-1D7A23EF8782}](https://github.com/user-attachments/assets/0270894d-be25-4a70-b9de-e93af2ebdc34)
 
+![{CEA16B03-2BE9-45A0-A306-0E056517238E}](https://github.com/user-attachments/assets/a2374520-ad02-4a71-87d8-2e1a3ff2d33f)
+
+Use Shift+F10 and enter the command OOBE\BYPASSNRO to skip microsoft account creation+internet setup.
+
+
 
 
 Reflection:
-I initially had difficulty with my virtual switch setup via HyperV, however fortunately I was able to figure it out and still maintain internet access. Everything went quite well in terms of general installation and setup, no complaints!!
+Initially had difficulty with the virtual switch setup via HyperV, however fortunately we were able to figure it out and still maintain internet access. Everything went quite well in terms of general installation and setup, no complaints!!
 
 
