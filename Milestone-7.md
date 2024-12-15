@@ -19,8 +19,11 @@ Create users for the groups sysadmin and webdev all within your AD Users and Com
 
 ![{BF7A7315-5A68-42E3-B9AD-38F6AC9E44CE}](https://github.com/user-attachments/assets/7d03bda8-e13f-4288-b27a-05afa11f2bbf)
 
+Folders for cloned vms.
+![{71733C89-D4E3-4CC4-9443-51C88A7879C9}](https://github.com/user-attachments/assets/91d26963-d430-44a3-a2b1-3f90091963c4)
 
-Reflection: Tried various times to get the network properly accessible, was able to ping both 10.0.6.2 AND 10.0.5.2 *(DMZ and MGMT) from my other machines but were inaccessible from the cloned VMS. permissions were set properly as you can see and AD accounts and groups. Networks were set up properly per my documentation but something kept going wrong.
+
+Reflection: Tried various times to get the network properly accessible, was able to ping both 10.0.6.2 AND 10.0.5.2 *(DMZ and MGMT) from my other machines but were inaccessible from the cloned VMS. permissions were set properly as you can see and AD accounts and groups. Networks were set up properly per my documentation but something kept going wrong. folders were created 
 
 
 
