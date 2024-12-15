@@ -105,6 +105,9 @@ Configure!
 
 Make sure to add the IPs for the given WAN and LAN!
 
+![{8CD40E42-45BE-415D-B5DA-865DBDC14302}](https://github.com/user-attachments/assets/3b140ed7-5f89-436d-acc3-b9a8d5f0bfe7)
+
+
 
 Reflection:
 I initially had difficulty with my virtual switch setup via HyperV, however fortunately I was able to figure it out and still maintain internet access.
